@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gerardosystem.app.Controller.MainController">
+   <children>
+      <Label layoutX="265.0" layoutY="30.0" text="ROPA">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Label>
+      <Label layoutX="57.0" layoutY="104.0" text="Ropa" />
+      <Label layoutX="57.0" layoutY="152.0" text="Talla" />
+      <Label layoutX="57.0" layoutY="200.0" text="Color" />
+      <Button layoutX="161.0" layoutY="294.0" mnemonicParsing="false" onAction="#onAgregar" text="Agregar" />
+      <TextField fx:id="tfRopa" layoutX="113.0" layoutY="100.0" />
+      <TextField fx:id="tfTalla" layoutX="114.0" layoutY="157.0" />
+      <TextField fx:id="tfColor" layoutX="115.0" layoutY="205.0" />
+      <ListView fx:id="lvDatos" layoutX="354.0" layoutY="70.0" prefHeight="200.0" prefWidth="200.0" />
+   </children>
+</AnchorPane>
